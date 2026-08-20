@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-dev-http-tools
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-dev-http-tools
+```
