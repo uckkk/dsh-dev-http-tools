@@ -1,0 +1,3 @@
+- insert:
+    - id: dev-http-tools
+      name: 'dsh-dev-http-tools'
